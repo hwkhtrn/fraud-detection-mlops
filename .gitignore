@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Data
+data/raw/*
+
+# ML
+mlruns/
+.dvc/
